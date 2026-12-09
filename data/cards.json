@@ -10464,5 +10464,3353 @@
   "Context and Interpretation": "See the Albums deck. Neither page I read claims one directly influenced the other, so do not assume it.",
   "Listening": "'God Only Knows', then 'A Day in the Life'.",
   "Source": "Derived from other decks in this collection; see the Source fields of the cards named in each Context."
+ },
+ {
+  "id": 1900000000001,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "region::caribbean",
+   "concept::creolization",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is creolization, and why does it matter for Caribbean music?",
+  "Back": "The development of a distinctive new cultural form from contact between two or more cultures.",
+  "Media": "",
+  "Context and Interpretation": "In Caribbean music African polyrhythm, call-and-response, repetition with subtle variation and skin drums blended with European melody, harmony, verse/chorus form and string and brass instruments (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.6 The Caribbean: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.06%3A_The_Caribbean"
+ },
+ {
+  "id": 1900000000002,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "region::caribbean",
+   "concept::history",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did the sugar plantations shape the population, and so the music, of the Caribbean?",
+  "Back": "Millions of enslaved Africans were brought in during the 17th, 18th and early 19th centuries, and after abolition East Indians came to the English-speaking islands.",
+  "Media": "",
+  "Context and Interpretation": "So each island has its own mix; Cohen contrasts Haiti (mostly African), Puerto Rico (African and Spanish) and Trinidad (roughly split between African and East Indian ancestry).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.6 The Caribbean: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.06%3A_The_Caribbean"
+ },
+ {
+  "id": 1900000000003,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "concept::creolization",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does Cohen organise Caribbean folk music on a 'continuum'?",
+  "Back": "From neo-African drumming and ritual chant at one end to European-sounding hymns, marches, social dance music and ballads at the other, with creolized forms between them.",
+  "Media": "",
+  "Context and Interpretation": "Cohen's examples of the middle: Cuba's son, Puerto Rico's plena, the Dominican meringue (merengue), Jamaica's mento and Trinidad's calypso.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.6 The Caribbean: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.06%3A_The_Caribbean"
+ },
+ {
+  "id": 1900000000004,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "concept::popular-music",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which modern pop forms grew from Caribbean folk music, according to Cohen?",
+  "Back": "Salsa (Cuba, Puerto Rico and New York), soca (Trinidad), reggae (Jamaica), konpa (Haiti) and zouk (Martinique and Guadeloupe).",
+  "Media": "",
+  "Context and Interpretation": "Cohen says mass media, emigration and tourism in the 20th century mixed Caribbean music with American and African pop styles.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.6 The Caribbean: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.06%3A_The_Caribbean"
+ },
+ {
+  "id": 1900000000005,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::caribbean",
+   "region::puerto-rico",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are Puerto Rico's three folk music genres, and where did each develop?",
+  "Back": "Jíbaro (Spanish-derived, interior farms and mountains), and bomba and plena (African-influenced, coastal towns).",
+  "Media": "",
+  "Context and Interpretation": "Cohen explains that coffee and tobacco, not sugar, dominated the economy, so fewer enslaved Africans arrived and Spanish culture stayed strong inland.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.7 Jibaro, Bomba, and Plena Music of Puerto Rico: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.07%3A_Jibaro_Bomba_and_Plena_Music_of_Puerto_Rico"
+ },
+ {
+  "id": 1900000000006,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::puerto-rico",
+   "genre::jibaro",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a jíbaro 'seis'?",
+  "Back": "A song in ten-line verse form about idealised love, motherhood, the farmer's suffering and the beauty of the countryside.",
+  "Media": "",
+  "Context and Interpretation": "The singer-poet (trovador) improvises décimas, ten-line stanzas, on the spot. The aguinaldo is a related Christmas form.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.7 Jibaro, Bomba, and Plena Music of Puerto Rico: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.07%3A_Jibaro_Bomba_and_Plena_Music_of_Puerto_Rico"
+ },
+ {
+  "id": 1900000000007,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::caribbean",
+   "region::puerto-rico",
+   "genre::jibaro",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What instruments make up a jíbaro ensemble?",
+  "Back": "Guitar, cuatro (a guitar with five doubled strings), maracas and güiro, backing a trovador.",
+  "Media": "",
+  "Context and Interpretation": "Cohen describes the vocal delivery as high, tense and dramatic.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.7 Jibaro, Bomba, and Plena Music of Puerto Rico: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.07%3A_Jibaro_Bomba_and_Plena_Music_of_Puerto_Rico"
+ },
+ {
+  "id": 1900000000008,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::puerto-rico",
+   "genre::bomba",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the features of Puerto Rican bomba?",
+  "Back": "Exuberant call-and-response singing between leader and chorus, interlocking drum patterns, and dancers responding to the lead drummer's improvisation.",
+  "Media": "",
+  "Context and Interpretation": "The ensemble is a pair of sticks (fúa or cuá) on a hard surface, a maraca and two or more barrel drums. It is the most African-influenced Puerto Rican folk style (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.7 Jibaro, Bomba, and Plena Music of Puerto Rico: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.07%3A_Jibaro_Bomba_and_Plena_Music_of_Puerto_Rico"
+ },
+ {
+  "id": 1900000000009,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::caribbean",
+   "region::puerto-rico",
+   "genre::plena",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is plena called 'the sung newspaper'?",
+  "Back": "Its songs relate current and historical events of community life ('el periódico cantado').",
+  "Media": "",
+  "Context and Interpretation": "Plena combines African-derived call-and-response, drumming and dance with European-derived melodies and harmonies, with panderetas (frame drums without jingles), güiro and accordion, harmonica or cuatro.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.7 Jibaro, Bomba, and Plena Music of Puerto Rico: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.07%3A_Jibaro_Bomba_and_Plena_Music_of_Puerto_Rico"
+ },
+ {
+  "id": 1900000000010,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::son",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where and when did the Cuban son originate?",
+  "Back": "In the highlands of eastern Cuba in the late 19th century, as a blend of Spanish and Bantu-rooted African elements.",
+  "Media": "",
+  "Context and Interpretation": "Spanish: the vocal style, the lyric metre and the tres (derived from the Spanish guitar). African: the clave rhythm, call and response and percussion such as bongo and maracas.",
+  "Listening": "Listen to an early sexteto son recording and find the clave.",
+  "Source": "Wikipedia, 'Son cubano' (secondary): https://en.wikipedia.org/wiki/Son_cubano"
+ },
+ {
+  "id": 1900000000011,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::son",
+   "concept::scholarly-disagreement",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How do scholars disagree about the son's origin?",
+  "Back": "Most musicologists place its ancestors in eastern Cuba (Oriente), but Peter Manuel proposed that much of its structure came from the contradanza in Havana in the later 19th century.",
+  "Media": "",
+  "Context and Interpretation": "Alejo Carpentier's story that the song 'Ma Teodora' was an early son is considered apocryphal.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Son cubano' (secondary): https://en.wikipedia.org/wiki/Son_cubano"
+ },
+ {
+  "id": 1900000000012,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::son",
+   "era::1917",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "When did the son reach Havana and get recorded?",
+  "Back": "It reached Havana around 1909, and the first recordings were made in 1917.",
+  "Media": "",
+  "Context and Interpretation": "Radio, which began in 1922, helped it become Cuba's most popular and influential genre by the late 1920s.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Son cubano' (secondary): https://en.wikipedia.org/wiki/Son_cubano"
+ },
+ {
+  "id": 1900000000013,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::son",
+   "concept::instrumentation",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was the 'classic' son sextet?",
+  "Back": "Guitar, tres, bongos, claves, maracas and double bass, as established by the Sexteto Habanero around 1920.",
+  "Media": "",
+  "Context and Interpretation": "In the 1930s many bands added a trumpet (septeto), and in the 1940s the conjunto added congas and piano.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Son cubano' (secondary): https://en.wikipedia.org/wiki/Son_cubano"
+ },
+ {
+  "id": 1900000000014,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "concept::clave",
+   "concept::rhythm",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the clave?",
+  "Back": "A rhythmic pattern, usually five strokes, used as a timeline for organising Cuban and related music, played on two wooden sticks.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Claves_227320.jpg\"><div class=\"cap\">Claves (two wooden sticks) Source: Wikimedia Commons, Claves.jpg (unknown author), CC BY-SA 3.0.</div></div><div class=\"mediaitem\">[sound:mus_Son_clave_d0facf.ogg]<div class=\"cap\">Son clave rhythm Source: Wikimedia Commons, Son clave.ogg (No machine-readable author provided. Cjb~commonswiki assumed (based on copyright), Public domain.</div></div>",
+  "Context and Interpretation": "In Spanish 'clave' means key. The pattern originated in sub-Saharan African traditions and appears in rumba, son, mambo, salsa and Afro-Cuban jazz.",
+  "Listening": "Tap a 3-2 son clave while listening to a salsa track.",
+  "Source": "Wikipedia, 'Clave (rhythm)' (secondary): https://en.wikipedia.org/wiki/Clave_(rhythm)"
+ },
+ {
+  "id": 1900000000015,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "concept::clave",
+   "genre::salsa",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which clave patterns are used in salsa?",
+  "Back": "Mostly the 3-2 and 2-3 son claves, and occasionally the 3-2 and 2-3 rumba claves.",
+  "Media": "",
+  "Context and Interpretation": "Instruments are either 'in clave' (congas, timbales, piano, tres) or independent of it (bass, maracas, güiro, cowbell).",
+  "Listening": "",
+  "Source": "Wikipedia, 'Salsa music' (secondary; cites Salazar, Sanabria and others): https://en.wikipedia.org/wiki/Salsa_music"
+ },
+ {
+  "id": 1900000000016,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::rumba",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the three main styles of Cuban rumba?",
+  "Back": "Yambú, columbia and guaguancó.",
+  "Media": "",
+  "Context and Interpretation": "Rumba arose in the late 19th century among Afro-Cuban workers in the poor neighbourhoods of Havana and Matanzas; 'rumba' also meant 'party'.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Rumba' (secondary): https://en.wikipedia.org/wiki/Rumba"
+ },
+ {
+  "id": 1900000000017,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::rumba",
+   "concept::terminology",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is the word 'rumba' ambiguous?",
+  "Back": "It names Cuban rumba, American ballroom 'rhumba' (based on son), rumba flamenca and Catalan rumba in Spain, Colombian rumba criolla, and Congolese rumba.",
+  "Media": "",
+  "Context and Interpretation": "Wikipedia says 'rumba' was the main marketing term for Cuban music in North America and Africa for much of the 20th century, which spread the confusion.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Rumba' (secondary): https://en.wikipedia.org/wiki/Rumba"
+ },
+ {
+  "id": 1900000000018,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::congolese-rumba",
+   "concept::diaspora",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Cuban son become 'Congolese rumba'?",
+  "Back": "Son recordings were broadcast on Radio Congo Belge in Léopoldville in the 1930s-40s; local bands imitated them, and the result was called 'rumba' (though it is son-based, not Cuban rumba).",
+  "Media": "",
+  "Context and Interpretation": "Franco's OK Jazz and Le Grand Kallé's African Jazz were leading groups; the faster subgenre is soukous. This links to the African and Diasporic deck.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Rumba' (secondary): https://en.wikipedia.org/wiki/Rumba"
+ },
+ {
+  "id": 1900000000019,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::mambo",
+   "era::1938",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did mambo begin?",
+  "Back": "As the 'danzón-mambo': a syncopated danzón with a final improvised section, pioneered by Arcaño y sus Maravillas in the late 1930s; Orestes López wrote the first danzón called 'Mambo' (1938).",
+  "Media": "",
+  "Context and Interpretation": "The section used guajeos (montunos) typical of the son. Big-band mambo was later popularised by Pérez Prado.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Mambo (music)' (secondary): https://en.wikipedia.org/wiki/Mambo_(music)"
+ },
+ {
+  "id": 1900000000020,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::cha-cha-cha",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which dance replaced mambo as the top dance genre in North America?",
+  "Back": "Cha-cha-chá, a slower ballroom style derived from the danzón, in the mid-1950s.",
+  "Media": "",
+  "Context and Interpretation": "By the 1970s mambo had been largely absorbed into salsa.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Mambo (music)' (secondary): https://en.wikipedia.org/wiki/Mambo_(music)"
+ },
+ {
+  "id": 1900000000021,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::cuba",
+   "genre::cha-cha-cha",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who created the cha-cha-chá, and how did it get its name?",
+  "Back": "Violinist Enrique Jorrín, who simplified syncopation to suit dancers (his 'La engañadora', 1951); the name imitates the sound of dancers' feet at the Silver Star Club in Havana.",
+  "Media": "",
+  "Context and Interpretation": "Jorrín also had his orchestra sing short refrains in unison.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Cha-cha-chá (music)' (secondary): https://en.wikipedia.org/wiki/Cha-cha-ch%C3%A1_(music)"
+ },
+ {
+  "id": 1900000000022,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::salsa",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is salsa, and what is it based on?",
+  "Back": "A Caribbean-influenced dance music (Cuba, Puerto Rico, Dominican Republic and others), mostly based on son montuno and son cubano with elements of cha-cha-chá, bolero, rumba, mambo, jazz and bomba and plena.",
+  "Media": "",
+  "Context and Interpretation": "The first album to mention 'Salsa' on its cover was La Sonora Habanera's in 1957; New York bands of Puerto Rican, Cuban and Dominican musicians shaped the 1970s sound.",
+  "Listening": "Listen to a Celia Cruz or Willie Colón salsa record.",
+  "Source": "Wikipedia, 'Salsa music' (secondary; cites Salazar, Sanabria and others): https://en.wikipedia.org/wiki/Salsa_music"
+ },
+ {
+  "id": 1900000000023,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::salsa",
+   "concept::terminology",
+   "concept::scholarly-disagreement",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who disputes the name 'salsa', and why?",
+  "Back": "Musicians such as Tito Puente ('the only salsa I know is sold in a bottle called ketchup') and Machito argued it was just Cuban music, while promoter Izzy Sanabria says he first used it for a genre in 1973.",
+  "Media": "",
+  "Context and Interpretation": "Celia Cruz said salsa is 'Cuban music with another name'. The term's origin is disputed, with Max Salazar tracing it to Ignacio Piñeiro's 1930 'Échale salsita'.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Salsa music' (secondary; cites Salazar, Sanabria and others): https://en.wikipedia.org/wiki/Salsa_music"
+ },
+ {
+  "id": 1900000000024,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::salsa",
+   "artist::arsenio-rodriguez",
+   "concept::instrumentation",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Arsenio Rodríguez shape salsa instrumentation?",
+  "Back": "He added a horn section and tumbadoras (congas) to the son cubano ensemble, creating the son montuno group that salsa bands inherited.",
+  "Media": "",
+  "Context and Interpretation": "Machito's band was first to use timbales; bongos, congas and timbales became standard salsa percussion.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Salsa music' (secondary; cites Salazar, Sanabria and others): https://en.wikipedia.org/wiki/Salsa_music"
+ },
+ {
+  "id": 1900000000025,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::salsa",
+   "concept::percussion",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What do the timbales, congas and bongos each play in a salsa band?",
+  "Back": "Timbales play the bell pattern, congas play the supporting drum part (the tumbao), and bongos improvise within a repetitive marcha (the martillo).",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Bongos_public_domain_aedeeb.jpg\"><div class=\"cap\">Bongos Source: Wikimedia Commons, Bongos (public domain).jpg (Take A Look In The Mirror), Public domain.</div></div>",
+  "Context and Interpretation": "In the montuno section the bongo player switches to a hand-held bongo bell. Typical tempo is about 160-220 bpm.",
+  "Listening": "Follow the cowbell, then the conga tumbao, then the clave in a salsa track.",
+  "Source": "Wikipedia, 'Salsa music' (secondary; cites Salazar, Sanabria and others): https://en.wikipedia.org/wiki/Salsa_music"
+ },
+ {
+  "id": 1900000000026,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::salsa",
+   "artist::celia-cruz",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is Celia Cruz called the 'Queen of Salsa'?",
+  "Back": "She was a leading Cuban singer from the 1950s (with the Sonora Matancera, 1950-65), left Cuba in 1960, and became strongly tied to salsa and Fania Records in the 1970s.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Celia_Cruz_1957_e45195.jpg\"><div class=\"cap\">Celia Cruz, 1957 Source: Wikimedia Commons, Celia Cruz, 1957.jpg (Ibrahim Arce (Narcy Studios photographer), most likely), Public domain.</div></div>",
+  "Context and Interpretation": "Her catchphrase '¡Azúcar!' is a symbol of salsa. She was nicknamed 'La Guarachera de Cuba'.",
+  "Listening": "Listen to 'Quimbara'.",
+  "Source": "Wikipedia, 'Celia Cruz' (secondary): https://en.wikipedia.org/wiki/Celia_Cruz"
+ },
+ {
+  "id": 1900000000027,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::dominican-republic",
+   "genre::merengue",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the origins and national role of Dominican merengue?",
+  "Back": "It developed in the mid-19th century in the Dominican Republic; dictator Rafael Trujillo (1930-61) made it the national music and dance style, and UNESCO listed it in 2016.",
+  "Media": "",
+  "Context and Interpretation": "The standard ensemble has accordion, güira and tambora, which Wikipedia reads as a synthesis of European, Taíno and African influences.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Merengue music' (secondary): https://en.wikipedia.org/wiki/Merengue_music"
+ },
+ {
+  "id": 1900000000028,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "region::dominican-republic",
+   "genre::merengue",
+   "concept::syncretism",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What does the typical merengue group represent?",
+  "Back": "Accordion (European), tambora, a two-headed drum (African), and güira (Taíno).",
+  "Media": "",
+  "Context and Interpretation": "This is an interpretive reading of the instruments, offered in the literature, not proof of each instrument's origin.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Merengue music' (secondary): https://en.wikipedia.org/wiki/Merengue_music"
+ },
+ {
+  "id": 1900000000029,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::latin-jazz",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the two main categories of Latin jazz?",
+  "Back": "Afro-Cuban jazz (based on Cuban dance rhythms, with ostinato patterns or a clave) and Afro-Brazilian jazz (samba and bossa nova).",
+  "Media": "",
+  "Context and Interpretation": "See Gillespie and Chano Pozo's 'Manteca' (1947) in the Artists deck and the bossa nova cards in the Brazilian deck.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Latin jazz' (secondary): https://en.wikipedia.org/wiki/Latin_jazz"
+ },
+ {
+  "id": 1900000000030,
+  "deck": "Music History::Latin American Music::Cuba and the Spanish Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::latin-jazz",
+   "concept::rhythm",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the habanera rhythm and why does it matter for jazz?",
+  "Back": "A tresillo-plus-backbeat pattern from the Cuban contradanza (habanera); Wikipedia calls it the first written music rhythmically based on an African motif.",
+  "Media": "",
+  "Context and Interpretation": "Wynton Marsalis calls tresillo the New Orleans 'clave', though technically it is only half a clave.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Latin jazz' (secondary): https://en.wikipedia.org/wiki/Latin_jazz"
+ },
+ {
+  "id": 1900000000031,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::ska",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is ska?",
+  "Back": "A Jamaican music of the late 1950s that combined mento with American jazz and rhythm and blues, with a walking bass line and rhythms on the offbeat; the precursor to rocksteady and reggae.",
+  "Media": "",
+  "Context and Interpretation": "In the early 1960s it was Jamaica's dominant music and was popular with British mods.",
+  "Listening": "Listen for the offbeat guitar or piano chop.",
+  "Source": "Wikipedia, 'Ska' (secondary): https://en.wikipedia.org/wiki/Ska"
+ },
+ {
+  "id": 1900000000032,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "concept::sound-system",
+   "genre::ska",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did sound systems lead to Jamaican recording?",
+  "Back": "Stranger Cole, Prince Buster, Coxsone Dodd and Duke Reid formed sound systems to play American R&B, then began recording their own songs.",
+  "Media": "",
+  "Context and Interpretation": "Sound system culture later fed into hip-hop (see the Jamaican roots card in the Hip-Hop deck).",
+  "Listening": "",
+  "Source": "Wikipedia, 'Ska' (secondary): https://en.wikipedia.org/wiki/Ska"
+ },
+ {
+  "id": 1900000000033,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::ska",
+   "concept::periodisation",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the three waves of ska?",
+  "Back": "The Jamaican scene of the 1960s; the British 2 Tone revival of the late 1970s (ska plus punk); and 'third wave' ska from many countries in the late 1980s and 1990s.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Wikipedia, 'Ska' (secondary): https://en.wikipedia.org/wiki/Ska"
+ },
+ {
+  "id": 1900000000034,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::ska",
+   "concept::terminology",
+   "concept::scholarly-disagreement",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where does the word 'ska' come from?",
+  "Back": "Unclear: Ernest Ranglin said musicians used it for the 'skat' of the scratching guitar; other accounts credit bassist Cluett Johnson or Byron Lee.",
+  "Media": "",
+  "Context and Interpretation": "Wikipedia lists several competing theories and notes that Ranglin denied one of them.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Ska' (secondary): https://en.wikipedia.org/wiki/Ska"
+ },
+ {
+  "id": 1900000000035,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::rocksteady",
+   "era::1966",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was rocksteady?",
+  "Back": "A Jamaican style from around 1966 that succeeded ska and preceded reggae, slower than ska, named for a dance and Alton Ellis's song 'Rocksteady'.",
+  "Media": "",
+  "Context and Interpretation": "Harmony groups such as the Techniques, the Paragons and the Heptones typified it, and the musicians had jazz training.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Rocksteady' (secondary): https://en.wikipedia.org/wiki/Rocksteady"
+ },
+ {
+  "id": 1900000000036,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::reggae",
+   "era::1968",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which song gave reggae its name?",
+  "Back": "Toots and the Maytals' 'Do the Reggay' (1968).",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Bob_Marley_d0cc71.jpg\"><div class=\"cap\">Bob Marley Source: Wikimedia Commons, Bob-Marley.jpg (Eddie Mallin), CC BY 2.0.</div></div>",
+  "Context and Interpretation": "Reggae originated in Jamaica in the late 1960s and developed from mento, ska and rocksteady.",
+  "Listening": "Listen to 'Do the Reggay'.",
+  "Source": "Wikipedia, 'Reggae' (secondary): https://en.wikipedia.org/wiki/Reggae"
+ },
+ {
+  "id": 1900000000037,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::reggae",
+   "concept::origins",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What traditions underlie reggae?",
+  "Back": "Mento, ska and rocksteady, plus Jamaican drumming traditions such as Kumina, Pukkumina, Revival Zion, Nyabinghi and burru.",
+  "Media": "",
+  "Context and Interpretation": "Reggae also draws on rhythm and blues and jazz.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Reggae' (secondary): https://en.wikipedia.org/wiki/Reggae"
+ },
+ {
+  "id": 1900000000038,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::reggae",
+   "concept::rhythm",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the main sound features of reggae?",
+  "Back": "A slower tempo than ska, emphasis on the downbeat in the drums and bass, short staccato guitar or piano chords on the offbeat, and a prominent, heavy bass.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_LIVE_DRUMS_Reggae_One_drop_half_time_pat_471481.ogg]<div class=\"cap\">Reggae one-drop drum pattern Source: Wikimedia Commons, LIVE DRUMS Reggae One-drop-half-time-pattern.ogg (Marc-Lautenbacher), CC BY-SA 4.0.</div></div>",
+  "Context and Interpretation": "Compare with funk's emphasis on 'the One' in the Soul and Funk deck.",
+  "Listening": "Listen to a Bob Marley track and find the offbeat chop.",
+  "Source": "Wikipedia, 'Reggae' (secondary): https://en.wikipedia.org/wiki/Reggae"
+ },
+ {
+  "id": 1900000000039,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::dub",
+   "concept::studio-technique",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is dub?",
+  "Back": "A style from late-1960s and early-1970s Jamaica that remixes existing recordings: vocals removed, rhythm section stressed (the 'riddim'), with echo and reverb added.",
+  "Media": "",
+  "Context and Interpretation": "Pioneers treated the mixing console as an instrument. See the studio-technique cards in the Electronic Music deck.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Dub music' (secondary): https://en.wikipedia.org/wiki/Dub_music"
+ },
+ {
+  "id": 1900000000040,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::dub",
+   "artist::king-tubby",
+   "artist::lee-scratch-perry",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who pioneered dub?",
+  "Back": "Engineers and producers such as King Tubby (Osbourne Ruddock), Scientist (Hopeton Brown), Lee 'Scratch' Perry and Errol Thompson.",
+  "Media": "",
+  "Context and Interpretation": "The Roland Space Echo was widely used for delay and echo effects in the 1970s; Augustus Pablo brought the melodica to dub.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Dub music' (secondary): https://en.wikipedia.org/wiki/Dub_music"
+ },
+ {
+  "id": 1900000000041,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::dub",
+   "concept::terminology",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where does the word 'dub' come from?",
+  "Back": "From film 'dubbing' (short for 'double'); in Jamaica, one-off acetate discs called dubplates were cut for sound system operators, and around 1968-69 they began to carry mixes with the vocals removed.",
+  "Media": "",
+  "Context and Interpretation": "Producer Bunny Lee recalls that the first vocal-free versions went down well as a novelty at a sound-system dance.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Dub music' (secondary): https://en.wikipedia.org/wiki/Dub_music"
+ },
+ {
+  "id": 1900000000042,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::dub",
+   "concept::lineage",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which later genres did dub influence?",
+  "Back": "Post-punk and punk, hip-hop, post-disco, house, techno, ambient, electronic dance music, jungle and drum and bass, and dubstep.",
+  "Media": "",
+  "Context and Interpretation": "See the Electronic Music and Hip-Hop decks.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Dub music' (secondary): https://en.wikipedia.org/wiki/Dub_music"
+ },
+ {
+  "id": 1900000000043,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::reggae",
+   "artist::bob-marley",
+   "era::1973",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who were the original Wailers, and which albums brought them international attention?",
+  "Back": "Bob Marley, Peter Tosh and Bunny Wailer, who formed in 1963; Catch a Fire and Burnin' (both 1973), after signing to Island Records.",
+  "Media": "",
+  "Context and Interpretation": "The group became Bob Marley and the Wailers; their shift to rhythm-based songwriting coincided with Marley's conversion to Rastafari.",
+  "Listening": "Listen to Catch a Fire.",
+  "Source": "Wikipedia, 'Bob Marley' (secondary): https://en.wikipedia.org/wiki/Bob_Marley"
+ },
+ {
+  "id": 1900000000044,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::jamaica",
+   "genre::reggae",
+   "artist::bob-marley",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the best-selling reggae album of all time?",
+  "Back": "Bob Marley and the Wailers' Legend (1984), a greatest-hits collection.",
+  "Media": "",
+  "Context and Interpretation": "Marley died in 1981; Wikipedia estimates his total sales at over 75 million records worldwide.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Bob Marley' (secondary): https://en.wikipedia.org/wiki/Bob_Marley"
+ },
+ {
+  "id": 1900000000045,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "concept::carnival",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Carnival come to Trinidad, according to Cohen?",
+  "Back": "From pre-Lenten European celebrations, which French planters took to Port of Spain in the 18th century; the African population took them over and blended in emancipation celebrations, creating a large annual festival by the mid-19th century.",
+  "Media": "",
+  "Context and Interpretation": "Cohen groups it with creolized carnivals in Rio de Janeiro and New Orleans.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000046,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "genre::calypso",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did calypso grow out of carnival?",
+  "Back": "From call-and-response street singing led by a 'chantwell'; by about 1900 it had lyrical melodies, bouncy syncopation, solo verses with a chorus, and string and horn accompaniment.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_Court_House_Scandal_Calypso_1bbcb7.ogg]<div class=\"cap\">Calypso, 'Court House Scandal' Source: Wikimedia Commons, Court House Scandal, Calypso.ogg (Gasybeaugosse2020), CC BY-SA 4.0.</div></div>",
+  "Context and Interpretation": "Calypso offered witty, satirical comment on social issues and scandals, often mocking the upper classes (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000047,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "genre::calypso",
+   "era::1957",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which calypsonians went to New York in the 1930s, and what craze followed?",
+  "Back": "Lord Invader, the Duke of Iron, Houdini and Roaring Lion, who sparked a US calypso craze that peaked with Harry Belafonte's 'Day-O' (1957).",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "Listen to 'Day-O'.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000048,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "genre::soca",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is soca?",
+  "Back": "A style created in Trinidad in the late 1970s that added American disco and soul to calypso, with a pounding bass line, heavy drums and riffing synthesizers; its lyrics mostly urge people to dance.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says soca lacks the wit and social comment of earlier calypso. The name means 'soul/calypso'.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000049,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "concept::steelpan",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did the steel pan develop?",
+  "Back": "From tamboo bamboo ensembles that in the mid-1930s experimented with paint cans and brake drums; after World War II tuners cut oil drums to make the first true steel drums, and by the 1950s pans were chromatic.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Photo_of_the_Hell_s_Gate_steelpan_band_1_e8bb93.jpg\"><div class=\"cap\">Hell's Gate steelpan band, 1950 Source: Wikimedia Commons, Photo of the \"Hell's Gate\" steelpan band (1950).jpg (Unknown authorUnknown author), Public domain.</div></div>",
+  "Context and Interpretation": "Players found that hammering a metal container into shapes gave different pitches.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000050,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::trinidad",
+   "concept::steelpan",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How is a steel orchestra organised?",
+  "Back": "Tenor pans play the main melody, double tenors and double seconds double it or add second melodies, cello and guitar pans give chords, and full-size drums play the moving bass line, with a drum kit, congas and an iron.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Steelpan_Instruments_at_Trinidad_and_Tob_438bfe.jpg\"><div class=\"cap\">Steelpan instruments at Trinidad and Tobago Carnival Source: Wikimedia Commons, Steelpan Instruments at Trinidad and Tobago Carnival.jpg (Kip1234), CC BY-SA 4.0.</div></div>",
+  "Context and Interpretation": "Orchestras can have up to 100 players in six or seven sections (Cohen).",
+  "Listening": "Listen to a steel orchestra playing a calypso arrangement.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000051,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::caribbean",
+   "region::usa",
+   "concept::carnival",
+   "concept::migration",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the Brooklyn West Indian Carnival?",
+  "Back": "A Labor Day festival on Eastern Parkway, modelled on Trinidad's, that grew after the 1965 immigration reforms and by the 1990s was the largest ethnic festival in the United States (about two million people).",
+  "Media": "",
+  "Context and Interpretation": "It began in Harlem and moved to central Brooklyn in the late 1960s. Mas bands dance to steel bands and sound trucks, and there is a panorama steel-band contest.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.8 Carnival Music from Trinidad and Brooklyn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.08%3A_Carnival_Music_from_Trinidad_and_Brooklyn"
+ },
+ {
+  "id": 1900000000052,
+  "deck": "Music History::Latin American Music::Jamaica and the English-speaking Caribbean",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::caribbean",
+   "genre::reggaeton",
+   "region::puerto-rico",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where did reggaeton come from?",
+  "Back": "From the Spanish-language reggae of Panama in the late 1980s, then popularised and dominated by Puerto Rican artists from the early 1990s, evolving from dancehall with hip-hop elements.",
+  "Media": "",
+  "Context and Interpretation": "The origin of the word is disputed: Daddy Yankee on the 1994 mixtape Playero 34 and DJ Erick's 1995 album are the usual claims.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Reggaeton' (secondary): https://en.wikipedia.org/wiki/Reggaeton"
+ },
+ {
+  "id": 1900000000053,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "region::south-america",
+   "source::cohen",
+   "genre::tango",
+   "region::argentina",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where and when did tango develop?",
+  "Back": "In the brothels of Buenos Aires in the last three decades of the 19th century, drawing on earlier Spanish and Creole forms.",
+  "Media": "",
+  "Context and Interpretation": "By about 1900 the urban middle class accepted it, and it was exported to the world (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.10 Argentina and Tango: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.10%3A_Argentina_and_Tango"
+ },
+ {
+  "id": 1900000000054,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::cohen",
+   "genre::tango",
+   "concept::reception",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why was tango a sensation in Europe and the US in the early 1910s?",
+  "Back": "Partly for its risqué image: a couples dance with dancers tightly clasped; music with its 'habanera' rhythm began to be called 'tango' everywhere.",
+  "Media": "",
+  "Context and Interpretation": "Cohen compares the rhythm to Carmen's aria in Bizet's opera.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.10 Argentina and Tango: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.10%3A_Argentina_and_Tango"
+ },
+ {
+  "id": 1900000000055,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::cohen",
+   "genre::tango",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did the tango ensemble grow?",
+  "Back": "From violin, flute and guitar (sometimes accordion), to bandoneón and piano around 1900, then double bass, and in the 1940s 'Golden Age' small orchestras with string sections, several bandoneóns and singers.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.10 Argentina and Tango: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.10%3A_Argentina_and_Tango"
+ },
+ {
+  "id": 1900000000056,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "region::south-america",
+   "source::cohen",
+   "genre::tango",
+   "concept::instruments",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a bandoneón?",
+  "Back": "A special 38-key accordion, one of the crucial instruments of the traditional tango ensemble.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Bandoneon_curved_fb8a22.jpg\"><div class=\"cap\">A bandoneón Source: Wikimedia Commons, Bandoneon-curved.jpg (unknown author), CC BY-SA 2.5.</div></div>",
+  "Context and Interpretation": "",
+  "Listening": "Listen for the bandoneón in a tango recording.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.10 Argentina and Tango: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.10%3A_Argentina_and_Tango | Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.29 Astor Piazzolla: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.29%3A_Astor_Piazzolla"
+ },
+ {
+  "id": 1900000000057,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::cohen",
+   "artist::astor-piazzolla",
+   "genre::tango",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Astor Piazzolla's early life shape his music?",
+  "Back": "Born in Argentina, he spent 1924-37 in the US; back home he arranged for popular bandleaders, studied with Alberto Ginastera, and in Paris (from 1954) with Nadia Boulanger.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Astor_Piazzolla_d7c9f0.jpg\"><div class=\"cap\">Astor Piazzolla Source: Wikimedia Commons, Astor Piazzolla.jpg (unknown author), Public domain.</div></div>",
+  "Context and Interpretation": "He formed his own band in 1944.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.29 Astor Piazzolla: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.29%3A_Astor_Piazzolla"
+ },
+ {
+  "id": 1900000000058,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::cohen",
+   "artist::astor-piazzolla",
+   "genre::nuevo-tango",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is nuevo tango?",
+  "Back": "Piazzolla's 'new tango', first widely criticised for abandoning traditions, later credited with renewing tango's international audience after its decline in the 1950s-60s.",
+  "Media": "",
+  "Context and Interpretation": "He wrote about 750 works including a bandoneón concerto; the Kronos Quartet played his music in the 1980s (Cohen).",
+  "Listening": "Listen to a Piazzolla tango and compare it with a Golden Age one.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.29 Astor Piazzolla: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.29%3A_Astor_Piazzolla | Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.10 Argentina and Tango: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.10%3A_Argentina_and_Tango"
+ },
+ {
+  "id": 1900000000059,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "region::south-america",
+   "source::cohen",
+   "genre::tango",
+   "artist::carlos-gardel",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Carlos Gardel?",
+  "Back": "A hugely popular tango singer of the 1920s and 1930s; Piazzolla was working on an opera about his life when he died.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Carlos_Gardel_en_Par_s_a_o_1923_56335f.jpg\"><div class=\"cap\">Carlos Gardel in Paris, 1923 Source: Wikimedia Commons, Carlos Gardel en París, año 1923.jpg (Unidentified photographer), Public domain.</div></div>",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.29 Astor Piazzolla: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.29%3A_Astor_Piazzolla"
+ },
+ {
+  "id": 1900000000060,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "region::south-america",
+   "source::wikipedia",
+   "genre::nueva-cancion",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is nueva canción?",
+  "Back": "A left-wing social movement and genre in Latin America and Iberia, with folk-inspired styles and socially committed lyrics, that emerged in the 1960s.",
+  "Media": "",
+  "Context and Interpretation": "It surfaced almost simultaneously in Argentina, Chile, Uruguay and Spain, and the term was adopted at the 1967 Encuentro de la Canción Protesta in Cuba.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Nueva canción' (secondary): https://en.wikipedia.org/wiki/Nueva_canci%C3%B3n"
+ },
+ {
+  "id": 1900000000061,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::wikipedia",
+   "genre::nueva-cancion",
+   "concept::instrumentation",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are typical instruments and poetic forms of nueva canción?",
+  "Back": "Guitar, often with quena, zampoña, charango or cajón; lyrics in forms such as the copla and décima.",
+  "Media": "",
+  "Context and Interpretation": "It draws on Andean music, música negra, Spanish and Cuban music.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Nueva canción' (secondary): https://en.wikipedia.org/wiki/Nueva_canci%C3%B3n"
+ },
+ {
+  "id": 1900000000062,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "region::south-america",
+   "source::wikipedia",
+   "genre::nueva-cancion",
+   "concept::censorship",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who were the transitional figures of nueva canción, and what risks did its musicians face?",
+  "Back": "Chile's Violeta Parra and Argentina's Atahualpa Yupanqui; under Cold War right-wing dictatorships musicians faced censorship, exile, torture, death and forced disappearance.",
+  "Media": "",
+  "Context and Interpretation": "Parra's 'Gracias a la vida' was later used in the Orange Revolution. Compare the Censorship and Politics deck.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Nueva canción' (secondary): https://en.wikipedia.org/wiki/Nueva_canci%C3%B3n"
+ },
+ {
+  "id": 1900000000063,
+  "deck": "Music History::Latin American Music::South America and Nueva Canción",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "region::south-america",
+   "source::wikipedia",
+   "genre::cumbia",
+   "region::colombia",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is cumbia?",
+  "Back": "A set of Latin American rhythms and folk dances, said to have come from Afro-Colombian funeral traditions, blending Indigenous, European and African elements.",
+  "Media": "",
+  "Context and Interpretation": "Traditional instruments are three drums (tambora, tambor alegre, llamador), gaita flutes and the guacharaca's 'chu-chucu-chu' rhythm.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Cumbia' (secondary): https://en.wikipedia.org/wiki/Cumbia"
+ },
+ {
+  "id": 1900000000064,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "region::india",
+   "genre::hindustani",
+   "concept::raga",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the two skeletal elements of Hindustani improvisation?",
+  "Back": "The raga (a pattern of ascending and descending pitches) and the tala (the organisation of rhythm in a recurring cycle of beats).",
+  "Media": "",
+  "Context and Interpretation": "Cohen says improvisation is central to North Indian classical music and is mastered only after years with a guru.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000065,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "concept::raga",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What do ragas carry beyond their pitches?",
+  "Back": "Extra-musical associations such as a colour, mood, season and time of day, which shape how it is improvised and heard.",
+  "Media": "",
+  "Context and Interpretation": "Cohen counts thousands of ragas and hundreds of talas; an improvisation can last from minutes to hours.",
+  "Listening": "Listen to a raga and note its mood.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000066,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "concept::tala",
+   "concept::meter",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does a tala differ from a Western bar?",
+  "Back": "A tala is a cycle of beats built from units of variable length (e.g. a 14-beat tala of 4+3+4+3) and can last far longer than a Western measure.",
+  "Media": "",
+  "Context and Interpretation": "Western music works mostly with cycles of two, three or four beats.",
+  "Listening": "Count the cycle of a tala while a tabla player marks it.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000067,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "concept::pitch",
+   "concept::microtones",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What does Cohen say about pitch in Indian music?",
+  "Back": "That it divides the octave into 22 parts, though only some are used in a given raga.",
+  "Media": "",
+  "Context and Interpretation": "This is the traditional 22-pitch (shruti) idea as Cohen states it; he stresses that the large pitch vocabulary adds to the subtlety of Indian melody.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000068,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "region::india",
+   "concept::texture",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the three parts of a typical Indian texture?",
+  "Back": "A drone, rhythmic improvisation on a pair of drums, and melodic improvisation by a singer or melody instrument.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000069,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "concept::sitar",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How is a sitar built?",
+  "Back": "A plucked string instrument with a long neck and a gourd at each end, six or seven played strings and nine to thirteen sympathetic strings.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Sitar_late_19th_Century_0d8182.jpg\"><div class=\"cap\">Sitar, late 19th century Source: Wikimedia Commons, Sitar, late 19th Century.jpg (unknown, MET museum), CC0.</div></div>",
+  "Context and Interpretation": "",
+  "Listening": "Listen to a sitar and listen for the resonance of the sympathetic strings.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000070,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What do the tabla and tambura do?",
+  "Back": "The tabla is a pair of hand drums tuned to the main tones of the melody; the tambura is a plucked drone instrument with four or five strings, each tuned to a tone of the basic scale.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Prop_Tabla_974016.jpg\"><div class=\"cap\">Tabla Source: Wikimedia Commons, Prop. Tabla.jpg (unknown author), CC BY-SA 3.0.</div></div>",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000071,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "concept::alap",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the alap?",
+  "Back": "The opening of a raga performance: a rhapsodic, rhythmically free section where the melody instrument is accompanied only by the drone.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_Sitar_sample_yaman_ddad90.ogg]<div class=\"cap\">Sitar, raga Yaman Source: Wikimedia Commons, Sitar sample yaman.ogg (Tito Dutta), CC BY-SA 3.0.</div></div>",
+  "Context and Interpretation": "Microtonal ornaments and slides between tones are typical.",
+  "Listening": "Listen to the first minutes of a raga with no drums.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000072,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "concept::gat",
+   "concept::form",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the gat, and how does a raga performance end?",
+  "Back": "After the drums enter, a short composed melodic phrase (the gat) recurs between longer improvisations; notes grow faster and the exchange between melody and drums accelerates to the end.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000073,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "genre::carnatic",
+   "concept::comparison",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does Carnatic music differ from Hindustani music?",
+  "Back": "Carnatic (South Indian) music evolved from ancient Hindu traditions with little Arabic or Islamic influence; it is mainly vocal, devotional and composed, whereas Hindustani music is improvised.",
+  "Media": "",
+  "Context and Interpretation": "Both use raga and tala, but Cohen says the classification systems are more developed in the south.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000074,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "genre::carnatic",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who are four great Carnatic composers, according to Cohen?",
+  "Back": "Purandara Dasa (1494-1564), Shyama Shastri (1762-1827), Tyagaraja (c. 1767-1848) and Muttuswami Dikshitar (1775-1835).",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000075,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "genre::carnatic",
+   "concept::form",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the form of many Carnatic compositions?",
+  "Back": "Pallavi (opening), anupallavi (middle) and charanam (conclusion), with an abbreviated pallavi as a refrain, and often an improvised section, the svara kalpana, sung to 'sa re ga ma' syllables.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000076,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "genre::carnatic",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is in a Carnatic concert ensemble?",
+  "Back": "A lead vocalist, violin, mridangam (two-headed drum), ghatam (mud pot) and one or two tamburas.",
+  "Media": "",
+  "Context and Interpretation": "The violin and the hand-pumped harmonium are Western instruments that have become standard in Carnatic music (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.3 India: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.03%3A_India"
+ },
+ {
+  "id": 1900000000077,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::india",
+   "artist::ravi-shankar",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Ravi Shankar reach Western audiences?",
+  "Back": "Through tours and recordings in the 1960s, his friendship with George Harrison (who studied with him), the Monterey Pop and Woodstock festivals, and the 1971 Concert for Bangladesh.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Ravi_Shankar_478682.jpg\"><div class=\"cap\">Ravi Shankar Source: Wikimedia Commons, Ravi Shankar.jpg (Markgoff2972), CC BY-SA 4.0.</div></div>",
+  "Context and Interpretation": "His first tour outside India was to the Soviet Union in 1954.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.39 Ravi Shankar: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.39%3A_Ravi_Shankar"
+ },
+ {
+  "id": 1900000000078,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "artist::ravi-shankar",
+   "concept::spirituality",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What does 'Nada Brahma' mean in Shankar's account of Indian music?",
+  "Back": "'Sound is God': music is a spiritual discipline on the path to self-realisation, and ragas are the vehicles by which the essence can be perceived.",
+  "Media": "",
+  "Context and Interpretation": "Cohen quotes Shankar saying the roots of Indian classical music are in the Vedic hymns of Hindu temples, so, as in Western music, they are religious.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.39 Ravi Shankar: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.39%3A_Ravi_Shankar"
+ },
+ {
+  "id": 1900000000079,
+  "deck": "Music History::World Music::India",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::india",
+   "artist::ravi-shankar",
+   "concept::influence",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Whom did Ravi Shankar influence in the West?",
+  "Back": "Philip Glass, and pop groups such as the Beatles, the Rolling Stones and Traffic.",
+  "Media": "",
+  "Context and Interpretation": "See the Psychedelic Rock and Minimalism cards. He also scored Gandhi and the Apu Trilogy; his daughters include sitarist Anoushka Shankar and Norah Jones.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.39 Ravi Shankar: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.39%3A_Ravi_Shankar"
+ },
+ {
+  "id": 1900000000080,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "region::indonesia",
+   "genre::gamelan",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a gamelan?",
+  "Back": "An Indonesian percussion ensemble of up to 80 musicians, mostly of bronze gongs, kettles and metal bars, that accompanies ceremonial plays, rituals, community events and dance.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Peralatan_Gamelan_Gong_c8e808.jpg\"><div class=\"cap\">Gamelan instruments (gongs) Source: Wikimedia Commons, Peralatan Gamelan (Gong).jpg (Herusutimbul), CC BY-SA 4.0.</div></div><div class=\"mediaitem\">[sound:mus_Gamelan_angka_1_Kraton_Ngayogyakarta_69ace7.ogg]<div class=\"cap\">Gamelan, Kraton Ngayogyakarta Source: Wikimedia Commons, Gamelan angka 1 Kraton Ngayogyakarta.ogg (RTB45), CC BY 4.0.</div></div>",
+  "Context and Interpretation": "All gamelan traditions are rooted in Hindu-Buddhism, and the instruments are treated as charged with power (Cohen).",
+  "Listening": "Listen to a gamelan and find the large gong marking the ends of cycles.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.4 Indonesia: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.04%3A_Indonesia"
+ },
+ {
+  "id": 1900000000081,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::indonesia",
+   "genre::gamelan",
+   "concept::melody",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How is a gamelan piece built?",
+  "Back": "On one fixed, unique melody (balungan in Java, pokok in Bali), passed down orally, with complex variations layered over it.",
+  "Media": "",
+  "Context and Interpretation": "The octave is divided into five or seven pitches in various ways, giving different scales (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.4 Indonesia: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.04%3A_Indonesia"
+ },
+ {
+  "id": 1900000000082,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::indonesia",
+   "genre::gamelan",
+   "concept::interlocking",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who sets the tempo and marks the structure in a gamelan?",
+  "Back": "Drummers playing interlocking patterns set the tempo; layers of melody coincide at points marked by the huge gongs.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says these layers mirror the overlapping of cosmological forces; that reading is his and the tradition's, not a technical description.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.4 Indonesia: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.04%3A_Indonesia"
+ },
+ {
+  "id": 1900000000083,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::indonesia",
+   "genre::gamelan",
+   "concept::social-context",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who owns a gamelan in Bali and in Java?",
+  "Back": "In Bali, village communities; in Java also families and the state.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.4 Indonesia: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.04%3A_Indonesia"
+ },
+ {
+  "id": 1900000000084,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::china",
+   "concept::notation",
+   "concept::philosophy",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What does Cohen say about notation and Confucius in Chinese music?",
+  "Back": "Chinese notation dates back to the 4th century BC, yet most music was passed on orally; Confucius in the 6th century BC wrote about music's value in living in harmony with nature and keeping society well regulated.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000085,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "region::china",
+   "genre::peking-opera",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the main features of Peking Opera?",
+  "Back": "Stylised movement and gesture, staging without sets or props, a tight nasal vocal timbre, and an orchestra whose 'conductor' is a percussionist.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Beijing_opera_307062273_6c41df.jpg\"><div class=\"cap\">Beijing opera performance Source: Wikimedia Commons, Beijing opera (307062273).jpg (Art Poskanzer from Berkeley, USA), CC BY 2.0.</div></div>",
+  "Context and Interpretation": "Until the 1920s all roles were sung by men and boys. Over 1,000 stories deal mostly with social and romantic relationships and military exploits (Cohen).",
+  "Listening": "Listen to Peking Opera and notice the percussion cues.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000086,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::china",
+   "genre::peking-opera",
+   "concept::heterophony",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the three musical traits of Peking Opera?",
+  "Back": "A pentatonic scale, monophonic texture, and heterophony.",
+  "Media": "",
+  "Context and Interpretation": "Heterophony is players spontaneously introducing variants of the same melody at the same time, producing brief moments of improvised polyphony.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000087,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::china",
+   "concept::classification",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does the Chinese system classify instruments?",
+  "Back": "By their materials: metal, stone, earth/clay, skin, silk, wood, gourd and bamboo.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Erhu_bc2124.png\"><div class=\"cap\">Erhu Source: Wikimedia Commons, Erhu.png (LDHan), Public domain.</div></div>",
+  "Context and Interpretation": "Examples include the erhu (bowed), pipa (lute), cheng and ch'in (plucked), bamboo flute and so-na (double reed).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000088,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::china",
+   "concept::politics",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did politics shape Chinese music after 1912?",
+  "Back": "Western influence was strong in 1912-49; from 1949 music served the Communist Party's ideology; the Cultural Revolution (1966-76) restricted it; since the 1980s traditional repertories have revived.",
+  "Media": "",
+  "Context and Interpretation": "Compare with the Censorship and Politics deck.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000089,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "region::china",
+   "concept::exchange",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was the 'Silk Road' for music?",
+  "Back": "A network of overland and naval trade routes, named by a 19th-century German geographer, along which China had contact with Eastern Europe, the Middle East, Southeast Asia and India.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says shared features such as the pentatonic scale in Japan and Korea reflect this contact.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.5 China: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.05%3A_China"
+ },
+ {
+  "id": 1900000000090,
+  "deck": "Music History::World Music::Indonesia and China",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::ethnomusicology",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is ethnomusicology?",
+  "Back": "The scholarly investigation of the music of different cultures: how, why, where and when music is created, who performs it, and its distinctive features.",
+  "Media": "",
+  "Context and Interpretation": "Cohen separates it from anthropology, the study of human customs and institutions generally.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.1 Selected World Cultures and Repertories: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.01%3A_Selected_World_Cultures_and_Repertories"
+ },
+ {
+  "id": 1900000000091,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::middle-east",
+   "genre::arabic-music",
+   "concept::maqam",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a maqam?",
+  "Back": "The Arabic system of melodic modes: a melody type and 'technique of improvisation' that defines the pitches, habitual phrases, important notes and development of a piece.",
+  "Media": "",
+  "Context and Interpretation": "Wikipedia counts 72 heptatonic maqam scales, built from augmented, major, neutral and minor seconds. A maqam has no fixed rhythm or meter.",
+  "Listening": "Listen to an Arabic improvisation (taqsim) and hear the pitch centre.",
+  "Source": "Wikipedia, 'Arabic maqam' (secondary): https://en.wikipedia.org/wiki/Arabic_maqam"
+ },
+ {
+  "id": 1900000000092,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::middle-east",
+   "concept::maqam",
+   "concept::microtones",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why can't maqam scales be played on a piano?",
+  "Back": "They are microtonal, not based on 12-tone equal temperament, so some notes fall between piano keys.",
+  "Media": "",
+  "Context and Interpretation": "For this reason maqam is mainly taught orally and by extensive listening.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Arabic maqam' (secondary): https://en.wikipedia.org/wiki/Arabic_maqam"
+ },
+ {
+  "id": 1900000000093,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::middle-east",
+   "concept::maqam",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which three musical cultures share the maqam family of modes?",
+  "Back": "Arabic, Persian and Turkish.",
+  "Media": "",
+  "Context and Interpretation": "The term first appears in 14th-century treatises by al-Safadi and Abdulqadir al-Maraghi.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Arabic maqam' (secondary): https://en.wikipedia.org/wiki/Arabic_maqam"
+ },
+ {
+  "id": 1900000000094,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::iran",
+   "concept::dastgah",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a dastgah?",
+  "Back": "The standard system of Persian art music, standardised in the 19th century after Persian music moved on from the maqam system; it is a collection of melodies called gushehs.",
+  "Media": "",
+  "Context and Interpretation": "About 12 of 50+ dastgahs are common, with Shur and Mahur called the 'mothers'. The full collection of gushehs is the radif, registered by UNESCO in 2009.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Dastgah' (secondary): https://en.wikipedia.org/wiki/Dastgah"
+ },
+ {
+  "id": 1900000000095,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::turkey",
+   "genre::ottoman-classical",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is Ottoman classical music?",
+  "Back": "The art music of the Ottoman Empire, performed by a solo singer with a small to medium ensemble, built on the makam modal system (over 600 used, at least 120 common) and rhythmic usul patterns.",
+  "Media": "",
+  "Context and Interpretation": "Typical instruments are the tanbur, ney, kemençe, keman and kanun.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Ottoman classical music' (secondary): https://en.wikipedia.org/wiki/Ottoman_classical_music"
+ },
+ {
+  "id": 1900000000096,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::turkey",
+   "concept::politics",
+   "concept::westernisation",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What happened to Ottoman classical music in the 19th and 20th centuries?",
+  "Back": "Westernisation led Ottoman elites to stop courtly patronage; musicians moved to entertainment, and the republican elite suppressed it further, before the 1980 military regime appropriated what remained.",
+  "Media": "",
+  "Context and Interpretation": "Wikipedia notes naming conventions for the tradition are disputed because of nationalisation.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Ottoman classical music' (secondary): https://en.wikipedia.org/wiki/Ottoman_classical_music"
+ },
+ {
+  "id": 1900000000097,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::middle-east",
+   "concept::oud",
+   "concept::instruments",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the oud?",
+  "Back": "A fretless, short-necked, pear-shaped lute, usually with 11 strings in six courses, central to Arabic music and an ancestor of the European lute.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Oud_MIM_PHX_6516b8.jpg\"><div class=\"cap\">Oud Source: Wikimedia Commons, Oud - MIM PHX.jpg (Frank Kovalchek from Anchorage, Alaska, USA), CC BY 2.0.</div></div>",
+  "Context and Interpretation": "It is the successor of the Persian barbat; its first full description is in al-Kindi's 9th-century epistle.",
+  "Listening": "Listen to an oud taqsim.",
+  "Source": "Wikipedia, 'Oud' (secondary): https://en.wikipedia.org/wiki/Oud"
+ },
+ {
+  "id": 1900000000098,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::middle-east",
+   "concept::qanun",
+   "concept::instruments",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the qanun?",
+  "Back": "A large zither with a thin trapezoidal soundboard, played in the Arab East, Turkey, Iran, Armenia, Greece and North Africa.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Q_n_n_MET_89_4_330_02a70b.jpg\"><div class=\"cap\">Qanun (Metropolitan Museum) Source: Wikimedia Commons, Qānūn - MET 89.4.330.jpg (unknown author), CC0.</div></div>",
+  "Context and Interpretation": "The name comes from the Greek 'kanon' (rule).",
+  "Listening": "",
+  "Source": "Wikipedia, 'Qanun (instrument)' (secondary): https://en.wikipedia.org/wiki/Qanun_(instrument)"
+ },
+ {
+  "id": 1900000000099,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::umm-kulthum",
+   "genre::arabic-music",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Umm Kulthum?",
+  "Back": "Egyptian singer (1904-1975) known as 'Kawkab el-Sharq' (Planet of the East) and 'The Voice of Egypt', widely regarded as the Arab world's most distinguished singer of the 20th century.",
+  "Media": "<div class=\"mediaitem\"><img src=\"mus_Umm_Kulthum_1969_8e50ff.jpg\"><div class=\"cap\">Umm Kulthum, 1969 Source: Wikimedia Commons, Umm Kulthum 1969.jpg (Unknown authorUnknown author), Public domain.</div></div>",
+  "Context and Interpretation": "Her 1975 funeral in Cairo drew over 4 million people.",
+  "Listening": "Listen to 'Inta Omri' or 'Al Atlal'.",
+  "Source": "Wikipedia, 'Umm Kulthum' (secondary): https://en.wikipedia.org/wiki/Umm_Kulthum"
+ },
+ {
+  "id": 1900000000100,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::umm-kulthum",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Umm Kulthum begin singing?",
+  "Back": "As a child from a village in Dakahlia, singing religious hymns with her father (a rural imam), who dressed her in boys' clothes because girls' singing was unacceptable in the countryside; she moved to Cairo in the early 1920s.",
+  "Media": "",
+  "Context and Interpretation": "She learned to recite the Qur'an through her father; she is reported to have memorised all of it.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Umm Kulthum' (secondary): https://en.wikipedia.org/wiki/Umm_Kulthum"
+ },
+ {
+  "id": 1900000000101,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::umm-kulthum",
+   "concept::vocal-style",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What marked Umm Kulthum's performances and repertoire?",
+  "Back": "Her powerful contralto voice, and long, musically and lyrically complex songs as well as religious hymns and classical Arabic poems.",
+  "Media": "",
+  "Context and Interpretation": "Her works include 'Ya Laylat al-Eid', 'Inta Omri', 'Al Atlal', 'Alf Laila wa Laila' and 'Rubaiyat Omar Khayyam'; she starred in six films.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Umm Kulthum' (secondary): https://en.wikipedia.org/wiki/Umm_Kulthum"
+ },
+ {
+  "id": 1900000000102,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::umm-kulthum",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who composed and wrote for Umm Kulthum?",
+  "Back": "Composers including Mohamed El Qasabgi, Zakaria Ahmed, Riad El Sunbati, Baligh Hamdi and Mohammed Abdel Wahab, and poets such as Ahmed Rami.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Wikipedia, 'Umm Kulthum' (secondary): https://en.wikipedia.org/wiki/Umm_Kulthum"
+ },
+ {
+  "id": 1900000000103,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::umm-kulthum",
+   "concept::politics",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was Umm Kulthum's role after the 1967 war?",
+  "Back": "She gave concerts in Arab and European countries to raise funds for the Egyptian war effort under the slogan 'Art for the War Effort', until shortly before the 1973 war.",
+  "Media": "",
+  "Context and Interpretation": "Wikipedia says her music and public persona were seen as authentically Egyptian and that she used her fame to promote Egyptian identity.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Umm Kulthum' (secondary): https://en.wikipedia.org/wiki/Umm_Kulthum"
+ },
+ {
+  "id": 1900000000104,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::wikipedia",
+   "region::egypt",
+   "artist::mohammed-abdel-wahab",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Mohammed Abdel Wahab?",
+  "Back": "Egyptian singer and actor (1902-1991) known for romantic and patriotic songs, who also composed Libya's national anthem (1951-69 and again since 2011).",
+  "Media": "",
+  "Context and Interpretation": "He also composed for Umm Kulthum.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Mohammed Abdel Wahab' (secondary): https://en.wikipedia.org/wiki/Mohammed_Abdel_Wahab"
+ },
+ {
+  "id": 1900000000105,
+  "deck": "Music History::World Music::Middle East",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "region::east-africa",
+   "region::egypt",
+   "genre::taarab",
+   "concept::exchange",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is taarab, and what is its Egyptian link?",
+  "Back": "A music popular in Tanzania and Kenya whose name comes from Arabic 'tarab' ('delight with music'); legend says Sultan Barghash of Zanzibar imported an ensemble from Egypt and sent a musician to learn the kanun there.",
+  "Media": "",
+  "Context and Interpretation": "Siti binti Saad was its first star in 1928. The sultan story is described as local legend.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Taarab' (secondary): https://en.wikipedia.org/wiki/Taarab"
+ },
+ {
+  "id": 1900000000106,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "genre::klezmer",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is klezmer?",
+  "Back": "The Yiddish dance music of Ashkenazi Jews, which developed in Eastern Europe in the Middle Ages and later moved to the United States.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_Der_Heyser_Bulgar_Stellar_Brass_United_S_53c5b3.mp3]<div class=\"cap\">Der Heyser Bulgar (klezmer tune) Source: Wikimedia Commons, Der Heyser Bulgar - Stellar Brass - United States Air Force Band of the Rockies.mp3 (Composition: Naftule Brandwein; Performance: United States Air Force Band of the), Public domain.</div></div>",
+  "Context and Interpretation": "The word comes from Hebrew 'klei-zemer', 'vessel of melody' (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000107,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "genre::klezmer",
+   "concept::instrumentation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did klezmer instrumentation change?",
+  "Back": "Fiddles, cellos, basses, flutes, drums and tsimbls (hammered dulcimers) up to the 18th century; by the early 19th century the clarinet was the lead melody instrument and brass instruments were added.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000108,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "genre::klezmer",
+   "concept::style",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are klezmer melodies and harmonies like?",
+  "Back": "Built in 8- or 16-bar AB or ABC sections with small variations; modal melodies with trills, slurs, slides and triplets; harmonies around minor chords with dramatic minor-major shifts.",
+  "Media": "",
+  "Context and Interpretation": "Dance pieces stress the downbeat of 2/4 or 4/4.",
+  "Listening": "Listen to klezmer clarinet and spot the slides.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000109,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "genre::klezmer",
+   "concept::improvisation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is a 'taxim' in klezmer?",
+  "Back": "A free-meter modal improvisation that begins some tunes, usually played on the clarinet.",
+  "Media": "",
+  "Context and Interpretation": "Compare with the alap in Indian music and the taqsim in Arabic music.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000110,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "genre::klezmer",
+   "artist::george-gershwin",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which famous work's opening clarinet glissando is 'thought to be influenced' by klezmer?",
+  "Back": "George Gershwin's Rhapsody in Blue.",
+  "Media": "",
+  "Context and Interpretation": "Cohen hedges this ('thought to be'), so treat it as an interpretation.",
+  "Listening": "Listen to the opening of Rhapsody in Blue.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000111,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "genre::klezmer",
+   "artist::dave-tarras",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Dave Tarras?",
+  "Back": "A virtuoso clarinetist, born in Ukraine, who immigrated to New York in 1922 and became the leading klezmer clarinetist of his generation, recording in the 1920s.",
+  "Media": "",
+  "Context and Interpretation": "Jewish musicians also created hybrids such as Yiddish swing under the influence of Tin Pan Alley and early jazz.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000112,
+  "deck": "Music History::World Music::Klezmer",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "genre::klezmer",
+   "artist::andy-statman",
+   "concept::revival",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How was klezmer revived in the 1970s?",
+  "Back": "By a new generation of Jewish musicians rediscovering their roots, led in New York by clarinetist Andy Statman, a student of Dave Tarras.",
+  "Media": "",
+  "Context and Interpretation": "Statman mixes in bluegrass, jazz, rock and Middle Eastern music; Cohen calls klezmer 'a true world music' today.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 8.11 Jewish Klezmer Music: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/08%3A_World_Music/8.11%3A_Jewish_Klezmer_Music"
+ },
+ {
+  "id": 1900000000113,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::instruments",
+   "concept::organology",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What questions help you understand an unfamiliar instrument?",
+  "Back": "What it is made of, how it makes sound, how its culture views it, how it is played, its timbre, its range, and how it is used.",
+  "Media": "",
+  "Context and Interpretation": "Cohen's list; materials may indicate a region and instruments may be sacred.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.1 Instruments: A World View: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View"
+ },
+ {
+  "id": 1900000000114,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::instruments",
+   "concept::classification",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the five ethnomusicological categories of instruments?",
+  "Back": "Aerophones, chordophones, membranophones, idiophones and electrophones.",
+  "Media": "",
+  "Context and Interpretation": "Each ends in Greek 'phone', sound. They are classified by how they produce sound.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.1 Instruments: A World View: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View"
+ },
+ {
+  "id": 1900000000115,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "concept::instruments",
+   "concept::classification",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is an idiophone?",
+  "Back": "An instrument whose own body produces the sound, such as bells, maracas and two sticks knocked together.",
+  "Media": "",
+  "Context and Interpretation": "Cohen: 'id' comes from the Greek for 'self'.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.1 Instruments: A World View: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View"
+ },
+ {
+  "id": 1900000000116,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "concept::instruments",
+   "concept::classification",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are an aerophone, a chordophone and a membranophone?",
+  "Back": "Sound from vibrating air (flute, trumpet), from strings (violin, guitar), and from a stretched membrane (drums).",
+  "Media": "",
+  "Context and Interpretation": "Cohen's example: blowing across a bottle creates an aerophone.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.1 Instruments: A World View: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View"
+ },
+ {
+  "id": 1900000000117,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::instruments",
+   "concept::electronic",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is an electrophone?",
+  "Back": "An instrument that makes sound by electric or electronic means, such as a synthesizer or computer.",
+  "Media": "",
+  "Context and Interpretation": "Cohen calls it a relatively new category; see the Electronic Music deck.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.1 Instruments: A World View: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.01%3A_Instruments-_A_World_View"
+ },
+ {
+  "id": 1900000000118,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::wikipedia",
+   "concept::instruments",
+   "concept::classification",
+   "status::partly-verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who devised the Hornbostel-Sachs system, and when?",
+  "Back": "Erich von Hornbostel and Curt Sachs, first published in 1914; it is the most widely used system among ethnomusicologists.",
+  "Media": "",
+  "Context and Interpretation": "It is modelled on the Dewey Decimal Classification, and Sachs added electrophones as the fifth class in 1940.",
+  "Listening": "",
+  "Source": "Wikipedia, 'Hornbostel–Sachs' (secondary): https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs"
+ },
+ {
+  "id": 1900000000119,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "concept::instruments",
+   "concept::classification",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is the saxophone a woodwind?",
+  "Back": "Because its mouthpiece resembles a clarinet's, even though its body is metal.",
+  "Media": "",
+  "Context and Interpretation": "Cohen's other examples: the modern flute is a metal woodwind, the French horn is brass but the English horn is a woodwind.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000120,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::instruments",
+   "concept::woodwinds",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How do woodwinds make sound?",
+  "Back": "Flutes by blowing across the mouthpiece at an angle, clarinets with a single reed, oboes and bassoons with double reeds.",
+  "Media": "",
+  "Context and Interpretation": "Pitch changes by opening and closing holes along the side.",
+  "Listening": "Compare flute, clarinet and oboe tone.",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000121,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::instruments",
+   "concept::brass",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How do brass instruments change pitch?",
+  "Back": "By lip pressure and air, and by changing tubing length with valves (trumpet, French horn, tuba) or a slide (trombone).",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000122,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::instruments",
+   "concept::strings",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are the string instruments of the Western orchestra?",
+  "Back": "Violin, viola, cello and double bass (plus the harp), played mostly with a horsehair bow or plucked (pizzicato).",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000123,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::instruments",
+   "concept::percussion",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the nucleus of the orchestral percussion section?",
+  "Back": "Two to four timpani (kettledrums), tuned by changing the tension of the head.",
+  "Media": "",
+  "Context and Interpretation": "Other instruments include snare and bass drum, cymbals, triangle, marimba and chimes.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000124,
+  "deck": "Music History::Musical Instruments::Classification and Families",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::instruments",
+   "concept::keyboard",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How is the piano classified?",
+  "Back": "As both a string and a percussion instrument, since felt hammers strike its strings.",
+  "Media": "",
+  "Context and Interpretation": "Cohen adds that the harpsichord is a plucked string and the organ a wind instrument; keyboards are self-sufficient rather than members of orchestral sections.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.3 Western Categories of Instruments: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.03%3A_Western_Categories_of_Instruments"
+ },
+ {
+  "id": 1900000000125,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::voice",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How are voices classified in the Western tradition?",
+  "Back": "Soprano, mezzo-soprano and alto for women's high, middle and low voices; tenor, baritone and bass for men's; a countertenor is a male singer with an alto range.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.2 Human Voice as Instrument: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.02%3A_Human_Voice_as_Instrument"
+ },
+ {
+  "id": 1900000000126,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::voice",
+   "concept::acoustics",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is the voice 'essentially a wind instrument'?",
+  "Back": "The lungs supply the air, the vocal cords vibrate, and the throat, mouth and nose form the resonating chamber; pitch varies with the tension of the opening between the cords.",
+  "Media": "",
+  "Context and Interpretation": "Compare with the extreme-vocals cards in the Metal deck.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.2 Human Voice as Instrument: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.02%3A_Human_Voice_as_Instrument"
+ },
+ {
+  "id": 1900000000127,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::voice",
+   "concept::timbre",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How do cultures differ in vocal tone colour?",
+  "Back": "A tight, nasal tone is associated with many Asian and Arabic traditions, while opera and gospel singers use a chest voice with pronounced vibrato.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says timbre is shaped by anatomy but also by aesthetic conventions and personal taste.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.2 Human Voice as Instrument: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.02%3A_Human_Voice_as_Instrument"
+ },
+ {
+  "id": 1900000000128,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::ensembles",
+   "concept::orchestra",
+   "era::baroque",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was the early Baroque orchestra?",
+  "Back": "About 16 to 20 strings plus a harpsichord continuo that doubled the bass line and filled in harmonies.",
+  "Media": "",
+  "Context and Interpretation": "The orchestra originated in the early Baroque with the rise of opera, and was often played in palace chambers.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.4 Ensembles: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.04%3A_Ensembles"
+ },
+ {
+  "id": 1900000000129,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "concept::ensembles",
+   "concept::orchestra",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did the orchestra grow from the Classical to the Romantic period?",
+  "Back": "To 40-60 players in the Classical period (pairs of woodwinds, horns, trumpets, timpani) and to 80 or more in the Romantic, with piccolo, English horn, trombone, tuba, harp and more percussion.",
+  "Media": "",
+  "Context and Interpretation": "In the 20th century there is no single concept of the orchestra (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.4 Ensembles: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.04%3A_Ensembles"
+ },
+ {
+  "id": 1900000000130,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::ensembles",
+   "genre::jazz",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How is a jazz big band organised?",
+  "Back": "Into reed (saxes, sometimes clarinets), brass (trumpets, trombones) and rhythm (piano, guitar, bass, drums) sections, usually playing from written arrangements.",
+  "Media": "",
+  "Context and Interpretation": "The rhythm section keeps rhythm and harmony for the soloists.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.4 Ensembles: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.04%3A_Ensembles"
+ },
+ {
+  "id": 1900000000131,
+  "deck": "Music History::Musical Instruments::Voices and Ensembles",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::ensembles",
+   "concept::voice",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the difference between a chorus and a choir?",
+  "Back": "A chorus is twenty or more singers grouped in soprano, alto, tenor and bass sections; 'choir' is sometimes used for choruses singing religious music.",
+  "Media": "",
+  "Context and Interpretation": "A cappella means voices alone.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 2.4 Ensembles: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/02%3A_Musical_Instruments_and_Ensembles/2.04%3A_Ensembles"
+ },
+ {
+  "id": 1900000000132,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::bach",
+   "era::baroque",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Where did Bach spend his career, and what was his reputation in life?",
+  "Back": "In towns and mid-size cities of northern Germany (Weimar, Cöthen, then Leipzig from 1723); in life he was known mainly as an organ virtuoso, and few of his works were published.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_J_S_Bach_Toccata_Adagio_und_Fuge_in_C_Du_f414b5.ogg]<div class=\"cap\">Bach, Toccata BWV 564 Source: Wikimedia Commons, J. S. Bach - Toccata, Adagio und Fuge in C-Dur - Toccata (BWV 564).ogg (Kerstin Wolf), CC BY 3.0.</div></div>",
+  "Context and Interpretation": "Cohen notes he was 'relatively unknown' yet deeply interested in the music of his predecessors and contemporaries (Buxtehude, Couperin, Vivaldi).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.03 Johann Sebastian Bach: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.03%3A_Johann_Sebastian_Bach"
+ },
+ {
+  "id": 1900000000133,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::bach",
+   "era::baroque",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Bach's jobs shape what he composed?",
+  "Back": "Organ works came from his church-organist posts, instrumental ensemble works from his time as Prince Leopold's director of chamber music at Cöthen, and Lutheran church music from his 27 years as cantor in Leipzig.",
+  "Media": "",
+  "Context and Interpretation": "Leipzig duties also included teaching boys at the St. Thomas school; the Well-Tempered Clavier's title page says it was written for 'Musical Youth Desirous of Learning'.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.03 Johann Sebastian Bach: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.03%3A_Johann_Sebastian_Bach"
+ },
+ {
+  "id": 1900000000134,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::bach",
+   "concept::counterpoint",
+   "era::baroque",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is the story behind Bach's 'Musical Offering'?",
+  "Back": "Visiting Frederick the Great, Bach improvised a fugue on a theme the king gave him, then wrote out contrapuntal elaborations of the 'royal theme' and dedicated them to the king.",
+  "Media": "",
+  "Context and Interpretation": "Cohen cites a contemporary account; it illustrates Bach's mastery of improvised counterpoint.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.03 Johann Sebastian Bach: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.03%3A_Johann_Sebastian_Bach"
+ },
+ {
+  "id": 1900000000135,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::bartok",
+   "concept::folk-music",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What made Béla Bartók both a composer and an ethnomusicologist?",
+  "Back": "With Zoltán Kodály he recorded thousands of peasant tunes on wax cylinders in Hungary and neighbouring regions and published scholarly studies of them.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says Bartók valued folk music for its own sake, not as 'exotic atmosphere'. He emigrated to the US in 1940.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.04 Béla Bartók: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.04%3A_Bela_Bartok"
+ },
+ {
+  "id": 1900000000136,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::bartok",
+   "concept::folk-music",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does folk music show up in Bartók's own style?",
+  "Back": "Modal melodies, irregular accents (groupings of 5s and 7s), drone accompaniments, heterophony and parallel motion, and folk-derived sonorities.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.04 Béla Bartók: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.04%3A_Bela_Bartok"
+ },
+ {
+  "id": 1900000000137,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::beethoven",
+   "era::classical",
+   "era::romantic",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did deafness shape Beethoven's career?",
+  "Back": "It ended his career as a pianist and curtailed conducting; he withdrew socially and put his energy into composition, hearing the music in his mind. At the 1824 premiere of the Ninth Symphony he heard nothing.",
+  "Media": "",
+  "Context and Interpretation": "Cohen cites his 1802 will confessing his deafness, and the surviving 'conversation books' in which others wrote their side of conversations.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.05 Ludwig van Beethoven: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.05%3A_Ludwig_van_Beethoven"
+ },
+ {
+  "id": 1900000000138,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::beethoven",
+   "era::classical",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How many symphonies, sonatas and quartets did Beethoven write?",
+  "Back": "9 symphonies, 32 piano sonatas, 16 string quartets and one opera (Fidelio).",
+  "Media": "<div class=\"mediaitem\">[sound:mus_Beethoven_Symphony_No_9_finale_opening_b_bddc98.wav]<div class=\"cap\">Beethoven, Symphony No. 9, finale opening Source: Wikimedia Commons, Beethoven Symphony No. 9, finale opening bars.wav (Ludwig van Beethoven), Public domain.</div></div>",
+  "Context and Interpretation": "Cohen adds that his funeral in 1827 was attended by 20,000 people.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.05 Ludwig van Beethoven: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.05%3A_Ludwig_van_Beethoven"
+ },
+ {
+  "id": 1900000000139,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::bernstein",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Bernstein become famous in 1943?",
+  "Back": "At 25 he substituted for an indisposed conductor of the New York Philharmonic in a nationally broadcast concert and got rave reviews on the front page of the New York Times.",
+  "Media": "",
+  "Context and Interpretation": "He was later its first American-born music director (1958-69).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.06 Leonard Bernstein: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.06%3A_Leonard_Bernstein"
+ },
+ {
+  "id": 1900000000140,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::bernstein",
+   "genre::musical-theatre",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which works are Bernstein's best known?",
+  "Back": "West Side Story (1957), Candide, Wonderful Town, the On the Waterfront film score, and Mass (1971, for the opening of the Kennedy Center).",
+  "Media": "",
+  "Context and Interpretation": "He also taught millions via TV lectures and young people's concerts.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.06 Leonard Bernstein: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.06%3A_Leonard_Bernstein"
+ },
+ {
+  "id": 1900000000141,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::chopin",
+   "era::romantic",
+   "concept::rubato",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was Chopin's instrument, and how did he perform?",
+  "Back": "Almost exclusively the piano; he retired from large public concerts and preferred small groups, known for delicacy and rubato (pushing forward and pulling back in tempo).",
+  "Media": "",
+  "Context and Interpretation": "Cohen quotes him: 'The public intimidates me.' Born near Warsaw, he settled in Paris in 1831 and had a liaison with George Sand from 1838.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.07 Frédéric Chopin: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.07%3A_Frederic_Chopin"
+ },
+ {
+  "id": 1900000000142,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "concept::instruments",
+   "concept::keyboard",
+   "era::romantic",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What does 'pianoforte' mean?",
+  "Back": "Italian for 'soft-loud', because the player controls volume through the pressure on the keys.",
+  "Media": "",
+  "Context and Interpretation": "Cohen: invented in Italy in the early 18th century; by Chopin's time its range was essentially that of the modern piano.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.07 Frédéric Chopin: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.07%3A_Frederic_Chopin"
+ },
+ {
+  "id": 1900000000143,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::copland",
+   "era::20th-century",
+   "concept::american-music",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What did Copland want American music to do?",
+  "Back": "Speak of universal things 'in a vernacular of American speech rhythms', reconciling accessible popular idiom with a modern language for cultivated listeners.",
+  "Media": "",
+  "Context and Interpretation": "His American works include Billy the Kid, Rodeo, Appalachian Spring, Lincoln Portrait and Fanfare for the Common Man; he won a Pulitzer, an Oscar and the Presidential Medal of Freedom.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.09 Aaron Copland: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.09%3A_Aaron_Copland"
+ },
+ {
+  "id": 1900000000144,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::dvorak",
+   "era::romantic",
+   "concept::nationalism",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What was Dvořák's 'From the New World' based on?",
+  "Back": "Simple pentatonic themes that Dvořák believed were common to Native American and African American music; the G major theme includes a fragment of 'Swing Low, Sweet Chariot'.",
+  "Media": "",
+  "Context and Interpretation": "It premiered at Carnegie Hall in 1893. Dvořák taught at the National Conservatory in New York from 1892.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.11 Antonín Dvořák: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.11%3A_Antonin_Dvorak"
+ },
+ {
+  "id": 1900000000145,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::gershwin",
+   "genre::tin-pan-alley",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did George Gershwin start his career?",
+  "Back": "As a Tin Pan Alley pianist and song plugger; his hit 'Swanee' (1919), popularised by Al Jolson, sold over a million copies.",
+  "Media": "",
+  "Context and Interpretation": "His shows with lyricist brother Ira included Lady, Be Good and Girl Crazy.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.14 George Gershwin: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.14%3A_George_Gershwin"
+ },
+ {
+  "id": 1900000000146,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::gershwin",
+   "genre::symphonic-jazz",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is 'symphonic jazz', and which Gershwin works belong to it?",
+  "Back": "Extended compositions fusing orchestral forms with jazz rhythms and tonalities: Rhapsody in Blue (1924), Concerto in F (1925) and An American in Paris (1928).",
+  "Media": "",
+  "Context and Interpretation": "Porgy and Bess (1935), part opera, part Broadway musical, followed; Gershwin died of a brain tumour in 1937 aged 38.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.14 George Gershwin: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.14%3A_George_Gershwin"
+ },
+ {
+  "id": 1900000000147,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::handel",
+   "era::baroque",
+   "concept::opera",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did castrati fit into Handel's operas?",
+  "Back": "They were male singers whose voices had been surgically prevented from changing at puberty; they sang leading male roles such as Caesar in Giulio Cesare.",
+  "Media": "",
+  "Context and Interpretation": "Today those roles are sung by women or countertenors, or transposed (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.16 George Frideric Handel: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.16%3A_George_Frederic_Handel"
+ },
+ {
+  "id": 1900000000148,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::handel",
+   "era::baroque",
+   "concept::oratorio",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is an oratorio, and how did Handel use it?",
+  "Back": "Like an opera in structure but on a religious subject and without costumes, scenery or acting; Handel wrote about 25, mostly on Old Testament stories in English, performed in Lent.",
+  "Media": "",
+  "Context and Interpretation": "Examples: Saul, Israel in Egypt, Samson, Joshua, Solomon (Cohen). He wrote 40+ operas and settled in London in 1712.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.16 George Frideric Handel: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.16%3A_George_Frederic_Handel"
+ },
+ {
+  "id": 1900000000149,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::haydn",
+   "era::classical",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What conditions shaped Haydn's style, in his own words?",
+  "Back": "Thirty years at the Esterházy court, where, 'set apart from the world', he could experiment with his orchestra and so 'had to become original'.",
+  "Media": "",
+  "Context and Interpretation": "He later lived in Vienna, befriended Mozart and taught young Beethoven.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.18 Franz Joseph Haydn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.18%3A_Franz_Joseph_Haydn"
+ },
+ {
+  "id": 1900000000150,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::haydn",
+   "era::classical",
+   "concept::string-quartet",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What did Haydn do for the string quartet and the symphony?",
+  "Back": "He raised the string quartet to the most important chamber ensemble and, among 104 symphonies, deepened motivic development in sonata form.",
+  "Media": "",
+  "Context and Interpretation": "He also wrote 52 piano sonatas and the oratorios The Creation and The Seasons.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.18 Franz Joseph Haydn: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.18%3A_Franz_Joseph_Haydn"
+ },
+ {
+  "id": 1900000000151,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::ives",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Charles Ives make his living, and why?",
+  "Back": "In the insurance business, because he believed a man could keep his music 'stronger, cleaner, bigger and freer' if he didn't try to make a living from it.",
+  "Media": "",
+  "Context and Interpretation": "He composed evenings and weekends; at his death most works were still in manuscript.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.19 Charles Ives: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.19%3A_Charles_Ives"
+ },
+ {
+  "id": 1900000000152,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::ives",
+   "era::20th-century",
+   "concept::quotation",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What do Ives's pieces often quote?",
+  "Back": "Marches, ragtime, patriotic songs, folk and popular songs, inside a dissonant and seemingly discontinuous texture.",
+  "Media": "",
+  "Context and Interpretation": "Titles include Central Park in the Dark, The Circus Band and the Concord Sonata.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.19 Charles Ives: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.19%3A_Charles_Ives"
+ },
+ {
+  "id": 1900000000153,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::joplin",
+   "genre::ragtime",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Scott Joplin?",
+  "Back": "The 'King of Ragtime', born in Texarkana, who wrote about 50 piano rags, a folk ballet and two operas; 'Maple Leaf Rag' (1899) made him famous.",
+  "Media": "",
+  "Context and Interpretation": "His opera Treemonisha (1910) was not fully staged at the time; he died of syphilis in 1917 after ragtime waned.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.20 Scott Joplin: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.20%3A_Scott_Joplin"
+ },
+ {
+  "id": 1900000000154,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::vivaldi",
+   "era::baroque",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What did Vivaldi do at the Pietà in Venice?",
+  "Back": "From 1703 he taught violin at the Pietà, a home for orphaned and indigent girls, writing concertos for the best students; records show payment for 140 concertos in 1723-29.",
+  "Media": "",
+  "Context and Interpretation": "He was a priest; his concerts at the Pietà were major social events.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.21 Antonio Vivaldi: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.21%3A_Antonio_Vivaldi"
+ },
+ {
+  "id": 1900000000155,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::vivaldi",
+   "era::baroque",
+   "concept::concerto",
+   "concept::ritornello",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What did Vivaldi standardise in the concerto?",
+  "Back": "A three-movement fast-slow-fast design and ritornello form for the fast movements.",
+  "Media": "<div class=\"mediaitem\">[sound:mus_Vivaldi_Four_Seasons_1_Spring_mvt_1_Alle_63d4a3.oga]<div class=\"cap\">Vivaldi, Spring, 1st movement Source: Wikimedia Commons, Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga (Antonio Vivaldi), CC BY-SA 4.0.</div></div>",
+  "Context and Interpretation": "About 500 concertos survive, around 200 for one violin.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.21 Antonio Vivaldi: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.21%3A_Antonio_Vivaldi"
+ },
+ {
+  "id": 1900000000156,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::meredith-monk",
+   "concept::extended-vocal-technique",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What kind of artist is Meredith Monk?",
+  "Back": "A composer and multidisciplinary performance artist who treats music, words, movement and staging as equally important.",
+  "Media": "",
+  "Context and Interpretation": "Her extended vocal techniques draw on non-European music, city sounds and animal cries. Works: Dolmen Music, Memory Song, Gotham Lullaby. Not to be confused with Thelonious Monk.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.24 Meredith Monk: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.24%3A_Meredith_Monk"
+ },
+ {
+  "id": 1900000000157,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::mozart",
+   "era::classical",
+   "status::needs-check",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Mozart's career differ from most composers' of his time?",
+  "Back": "He broke with the Salzburg archbishop in 1781 and became one of the first composers to work as a free agent in Vienna rather than for church or aristocracy.",
+  "Media": "",
+  "Context and Interpretation": "He toured Europe as a child prodigy from age six; his Vienna operas include Marriage of Figaro (1786) and Don Giovanni (1787). He died at 35 and was buried in a common grave. Note: Cohen's page says both premiered in Prague; standard sources place Figaro's premiere in Vienna and Don Giovanni's in Prague, so check before quoting.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.26 Wolfgang Amadeus Mozart: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.26%3A_Wolfgang_Amadeus_Mozart"
+ },
+ {
+  "id": 1900000000158,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::clara-schumann",
+   "concept::gender",
+   "era::romantic",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why were so few women composers recorded before the 20th century, according to Cohen?",
+  "Back": "Attitudes about women's role, presumptions about their intellect, lack of education and training, financial dependence on men, and exclusion from many musical activities.",
+  "Media": "",
+  "Context and Interpretation": "Clara Wieck Schumann was an exception: trained as a pianist by her father from age five and a public performer from age nine.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.27 Clara Wieck Schumann: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.27%3A_Clara_Wieck_Schumann"
+ },
+ {
+  "id": 1900000000159,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::puccini",
+   "era::romantic",
+   "genre::opera",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What are Puccini's most famous operas?",
+  "Back": "La Bohème (1896), Tosca (1900) and Madama Butterfly (1904); his last, Turandot, was unfinished at his death.",
+  "Media": "",
+  "Context and Interpretation": "At the 1926 premiere Toscanini stopped at the point Puccini had reached: 'Here the opera finishes, because at this point the Maestro died.'",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.30 Giacomo Puccini: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.30%3A_Giacomo_Puccini"
+ },
+ {
+  "id": 1900000000160,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::josquin",
+   "era::renaissance",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why was Josquin des Prez so highly regarded?",
+  "Back": "For his mastery of counterpoint and his expressive setting of words; one commentator called him to music what Michelangelo was to the visual arts.",
+  "Media": "",
+  "Context and Interpretation": "Printing helped preserve his music, and some works once attributed to him are now thought to be by others published under his name to sell more.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.32 Josquin des Prez: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.32%3A_Josquin_des_Prez"
+ },
+ {
+  "id": 1900000000161,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::schubert",
+   "era::romantic",
+   "concept::art-song",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why is Schubert called 'the father of the art song'?",
+  "Back": "He wrote over 600 songs for voice and piano that matched poetry by Goethe, Schiller and Heine with music of unprecedented insight.",
+  "Media": "",
+  "Context and Interpretation": "An art song is notated and composed to connect words and music, unlike a folk song. He died at 31, poor and little known (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.33 Franz Schubert: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.33%3A_Franz_Schubert"
+ },
+ {
+  "id": 1900000000162,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::stravinsky",
+   "era::20th-century",
+   "concept::modernism",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why did The Rite of Spring cause a near riot in 1913?",
+  "Back": "Its subject (a pagan ritual with a sacrificed virgin), raw sensuality and hypnotic repetition, paralleled by repeated choreography, offended many.",
+  "Media": "",
+  "Context and Interpretation": "Cohen links its 'primitivism' to Picasso's African sculpture and Cubism; it was Stravinsky's third ballet for Diaghilev's Ballets Russes after The Firebird and Petrushka.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.35 Igor Stravinsky: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.35%3A_Igor_Stravinsky"
+ },
+ {
+  "id": 1900000000163,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::schoenberg",
+   "era::20th-century",
+   "concept::twelve-tone",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What did Schoenberg do between 1915 and 1923?",
+  "Back": "He stopped composing to formulate his twelve-tone method, on which all his works after 1923 are based.",
+  "Media": "",
+  "Context and Interpretation": "He emigrated after Hitler's rise (1933) and taught at UCLA until 1944.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.36 Arnold Schoenberg: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.36%3A_Arnold_Schoenberg"
+ },
+ {
+  "id": 1900000000164,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::ruth-crawford-seeger",
+   "era::20th-century",
+   "concept::folk-revival",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Who was Ruth Crawford Seeger?",
+  "Back": "An American 'ultra-modern' composer (String Quartet 1931, using 'dissonant counterpoint') who later became a folk song transcriber and published collections for children.",
+  "Media": "",
+  "Context and Interpretation": "She married Charles Seeger; her children Mike and Peggy and stepson Pete became major folk figures.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.38 Ruth Crawford Seeger: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.38%3A_Ruth_Crawford_Seeger"
+ },
+ {
+  "id": 1900000000165,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::reich",
+   "genre::minimalism",
+   "era::20th-century",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which non-Western traditions shaped Steve Reich?",
+  "Back": "African (Ewe) drumming, studied in Ghana, and Balinese gamelan; he later studied Hebrew cantillation.",
+  "Media": "",
+  "Context and Interpretation": "Cohen: from Ghana he took the 'timeline' idea, a basic rhythm over which others play repeated patterns, giving polyrhythm. Quote: non-Western music is 'the single most important source of new ideas'.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.40 Steve Reich: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.40%3A_Steve_Reich"
+ },
+ {
+  "id": 1900000000166,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::reich",
+   "genre::minimalism",
+   "concept::sampling",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How does Reich use recorded speech?",
+  "Back": "As musical material, e.g. a taped street vendor's phrase is the main idea of 'Check it out' in City Life.",
+  "Media": "",
+  "Context and Interpretation": "",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.40 Steve Reich: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.40%3A_Steve_Reich"
+ },
+ {
+  "id": 1900000000167,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::varese",
+   "era::20th-century",
+   "concept::organized-sound",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "How did Varèse define music?",
+  "Back": "As 'organized sound', claiming the right to make music with any and all sounds, even 'noise'.",
+  "Media": "",
+  "Context and Interpretation": "Ionisation (1931) is for percussion alone, including sirens and anvils. His Poème électronique played from tape inside a pavilion by Le Corbusier (Cohen).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.41 Edgard Varèse: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.41%3A_Edgard_Varese"
+ },
+ {
+  "id": 1900000000168,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::2",
+   "source::cohen",
+   "artist::verdi",
+   "era::romantic",
+   "concept::nationalism",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Why was Verdi tied to the Risorgimento?",
+  "Back": "His career coincided with Italian unification; his operas' stories of tyranny and lost liberty struck a chord, and 'VIVA VERDI' doubled as a slogan for Vittorio Emanuele, Re d'Italia.",
+  "Media": "",
+  "Context and Interpretation": "Cohen says the scenes had no direct link to contemporary events; the connection was in audience reception.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.42 Giuseppe Verdi: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.42%3A_Giuseppe_Verdi"
+ },
+ {
+  "id": 1900000000169,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::1",
+   "source::cohen",
+   "artist::verdi",
+   "era::romantic",
+   "genre::opera",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "Which operas are Verdi staples?",
+  "Back": "Macbeth, Rigoletto, Il trovatore, La traviata, Un ballo in maschera, La forza del destino, Don Carlos, Aida, Otello and Falstaff.",
+  "Media": "",
+  "Context and Interpretation": "Nearly all are dark, violent stories ending in death; his first and last operas were comic.",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.42 Giuseppe Verdi: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.42%3A_Giuseppe_Verdi"
+ },
+ {
+  "id": 1900000000170,
+  "deck": "Music History::Important Artists",
+  "tags": [
+   "music",
+   "difficulty::3",
+   "source::cohen",
+   "artist::laurie-anderson",
+   "era::20th-century",
+   "genre::performance-art",
+   "status::verified",
+   "MusicHistory-CC-BY-SA"
+  ],
+  "Front": "What is Laurie Anderson's 'O Superman'?",
+  "Back": "An eight-minute story-song from her piece United States that reached number 2 on the British charts in 1981, mixing clichés, slogans and asides.",
+  "Media": "",
+  "Context and Interpretation": "She also invented the tape-bow violin in 1975 (playback head instead of strings, magnetic tape as bow hair).",
+  "Listening": "",
+  "Source": "Douglas Cohen, Music: Its Language, History, and Culture (CC BY 4.0), 9.01 Laurie Anderson: https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_-_Its_Language_History_and_Culture_(Cohen)/09%3A_Musician_Biographies/9.01%3A_Laurie_Anderson"
  }
 ]

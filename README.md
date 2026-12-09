@@ -1,8 +1,8 @@
 # Music History: a free, source-cited Anki deck
 
-522 flashcards on the history of music, from sound and notation to Gregorian chant, Baroque and Romantic music,
-blues and jazz, rock, metal, soul and funk, hip-hop, Brazilian music, electronic music, music and society, and
-the lives and landmark albums of major artists. More than half of the cards have a photograph, diagram or audio sample, and every
+692 flashcards on the history of music, from sound and notation to Gregorian chant, Baroque and Romantic music,
+blues and jazz, rock, metal, soul and funk, hip-hop, Brazilian music, Latin American and Caribbean music, world music (India, Indonesia, China, the Middle East, klezmer), instruments and ensembles, electronic music, music and society, and
+the lives and landmark albums of major artists. Nearly half of the cards have a photograph, diagram or audio sample, and every
 card names its source.
 
 Built as a self-study guide for a visual and auditory learner. Free to use, share and improve.
@@ -13,8 +13,8 @@ Get the deck from the [latest release](../../releases/latest):
 
 | File | Contents | Size |
 |---|---|---|
-| `Music-History-full.apkg` | all cards, images and audio samples | 125 MB |
-| `Music-History-lite.apkg` | all cards and images, no audio | 22 MB |
+| `Music-History-full.apkg` | all cards, images and audio samples | 145 MB |
+| `Music-History-lite.apkg` | all cards and images, no audio | 24 MB |
 
 In Anki: **File > Import**, choose the `.apkg` file. The cards appear under a deck called `Music History`,
 split into sub-decks (see below). Media is included in the package. The `.apkg` files import as new notes;
@@ -36,18 +36,19 @@ they do not touch your existing decks.
 | Genres | 3 |  |
 | Hip-Hop | 20 | Origins and Techniques (10); Styles and Context (10) |
 | Important Albums | 27 |  |
-| Important Artists | 32 |  |
+| Important Artists | 71 |  |
+| Latin American Music | 63 | Cuba and the Spanish Caribbean (30); Jamaica and the English-speaking Caribbean (22); South America and Nueva Canción (11) |
 | Metal | 40 | Extreme Vocals (9); Origins and Sound (13); Subgenres (18) |
 | Modern Classical Music | 17 |  |
 | Music and Society | 42 | Censorship and Politics (13); Performance, Audience and Technology (19); Race, Industry and Gender (10) |
 | Music Technology | 1 |  |
 | Music Theory | 30 |  |
-| Musical Instruments | 5 |  |
+| Musical Instruments | 24 | Classification and Families (12); Voices and Ensembles (7) |
 | Renaissance | 12 |  |
 | Rock | 36 | Progressive and Krautrock (13); Punk (7); Rock and Roll to Psychedelia (16) |
 | Romantic Period | 12 |  |
 | Soul and Funk | 27 | Disco (7); Funk (9); Soul and Motown (11) |
-| World Music | 8 |  |
+| World Music | 57 | India (16); Indonesia and China (11); Klezmer (7); Middle East (15) |
 
 ## Card fields
 
@@ -113,4 +114,3 @@ python tools/build_apkg.py --media media --out dist
 Corrections, better sources and new cards are welcome: open an issue or a pull request. For a fix, say which card,
 what is wrong, and what source you checked. Keep cards atomic (one fact), cite a source, and prefer free ones.
 
-Planned but not yet written: Latin American and Caribbean music.
